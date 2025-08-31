@@ -39,7 +39,7 @@ Case: A coffee brand expanding in **Berlin**, aiming to capture high-intent sear
 ---
 
 ## 📑 Full Report  
-[👉 Download the full project report (PDF)](Project%201.pdf)  
+[👉 Download the full project report (PDF)](Cafe_Expansion_Berlin_Project.pdf) 
 
 ---
 
